@@ -27,7 +27,7 @@ local StealStartTime = 0
 local CIRCLE_RADIUS = AUTO_STEAL_PROX_RADIUS
 local PART_THICKNESS = 0.3
 local PART_HEIGHT = 0.2
-local PART_COLOR = Color3.fromRGB(0, 255, 255)
+local PART_COLOR = Color3.fromRGB(100, 200, 255)   -- ← changed to light cyan-blue
 local PartsCount = 65
 local circleParts = {}
 local circleEnabled = true
@@ -340,16 +340,16 @@ frameCorner.Parent = buttonFrame
 local frameStroke = Instance.new("UIStroke")
 frameStroke.Thickness = 1.3
 frameStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-frameStroke.Color = Color3.fromRGB(255, 255, 255)
+frameStroke.Color = Color3.fromRGB(100, 200, 255)   -- ← changed
 frameStroke.Parent = buttonFrame
 
 local frameGradient = Instance.new("UIGradient")
 frameGradient.Color = ColorSequence.new({
-    ColorSequenceKeypoint.new(0.00, Color3.fromRGB(255, 50, 50)),
+    ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 80, 180)),     -- ← dark blue
     ColorSequenceKeypoint.new(0.25, Color3.fromRGB(0, 0, 0)),
-    ColorSequenceKeypoint.new(0.50, Color3.fromRGB(255, 50, 50)),
+    ColorSequenceKeypoint.new(0.50, Color3.fromRGB(100, 200, 255)),  -- ← light blue
     ColorSequenceKeypoint.new(0.75, Color3.fromRGB(0, 0, 0)),
-    ColorSequenceKeypoint.new(1.00, Color3.fromRGB(255, 50, 50))
+    ColorSequenceKeypoint.new(1.00, Color3.fromRGB(0, 80, 180))      -- ← dark blue
 })
 frameGradient.Parent = frameStroke
 
@@ -406,16 +406,16 @@ showbarCorner.Parent = showbarFrame
 local uiStroke = Instance.new("UIStroke")
 uiStroke.Thickness = 1.2
 uiStroke.Transparency = 0
-uiStroke.Color = Color3.fromRGB(255, 255, 255)
+uiStroke.Color = Color3.fromRGB(100, 200, 255)   -- ← changed
 uiStroke.Parent = showbarFrame
 
 local uiGradient = Instance.new("UIGradient")
 uiGradient.Color = ColorSequence.new({
-    ColorSequenceKeypoint.new(0.00, Color3.fromRGB(255, 50, 50)),
+    ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 80, 180)),     -- ← dark
     ColorSequenceKeypoint.new(0.20, Color3.fromRGB(0, 0, 0)),
-    ColorSequenceKeypoint.new(0.50, Color3.fromRGB(255, 50, 50)),
+    ColorSequenceKeypoint.new(0.50, Color3.fromRGB(100, 200, 255)),  -- ← light
     ColorSequenceKeypoint.new(0.80, Color3.fromRGB(0, 0, 0)),
-    ColorSequenceKeypoint.new(1.00, Color3.fromRGB(255, 50, 50))
+    ColorSequenceKeypoint.new(1.00, Color3.fromRGB(0, 80, 180))      -- ← dark
 })
 uiGradient.Parent = uiStroke
 
@@ -433,7 +433,7 @@ progressBarCorner.Parent = progressBarBg
 local progressBarFill = Instance.new("Frame")
 progressBarFill.Size = UDim2.new(0, 0, 1, 0)
 progressBarFill.Position = UDim2.new(0, 0, 0, 0)
-progressBarFill.BackgroundColor3 = Color3.fromRGB(255, 50, 50)
+progressBarFill.BackgroundColor3 = Color3.fromRGB(100, 200, 255)   -- ← changed to light blue
 progressBarFill.BorderSizePixel = 0
 progressBarFill.Parent = progressBarBg
 
@@ -443,9 +443,9 @@ fillCorner.Parent = progressBarFill
 
 local fillGradient = Instance.new("UIGradient")
 fillGradient.Color = ColorSequence.new({
-    ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 50, 50)),
-    ColorSequenceKeypoint.new(0.5, Color3.fromRGB(255, 150, 50)),
-    ColorSequenceKeypoint.new(1, Color3.fromRGB(255, 50, 50))
+    ColorSequenceKeypoint.new(0,   Color3.fromRGB(100, 200, 255)),   -- light
+    ColorSequenceKeypoint.new(0.5, Color3.fromRGB(60, 140, 220)),    -- mid blue
+    ColorSequenceKeypoint.new(1,   Color3.fromRGB(0, 80, 180))       -- dark
 })
 fillGradient.Parent = progressBarFill
 
@@ -465,16 +465,16 @@ radiusCorner.Parent = radiusFrame
 local radiusStroke = Instance.new("UIStroke")
 radiusStroke.Thickness = 1.2
 radiusStroke.Transparency = 0
-radiusStroke.Color = Color3.fromRGB(255, 255, 255)
+radiusStroke.Color = Color3.fromRGB(100, 200, 255)   -- ← changed
 radiusStroke.Parent = radiusFrame
 
 local radiusGradient = Instance.new("UIGradient")
 radiusGradient.Color = ColorSequence.new({
-    ColorSequenceKeypoint.new(0.00, Color3.fromRGB(255, 50, 50)),
+    ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 80, 180)),
     ColorSequenceKeypoint.new(0.20, Color3.fromRGB(0, 0, 0)),
-    ColorSequenceKeypoint.new(0.50, Color3.fromRGB(255, 50, 50)),
+    ColorSequenceKeypoint.new(0.50, Color3.fromRGB(100, 200, 255)),
     ColorSequenceKeypoint.new(0.80, Color3.fromRGB(0, 0, 0)),
-    ColorSequenceKeypoint.new(1.00, Color3.fromRGB(255, 50, 50))
+    ColorSequenceKeypoint.new(1.00, Color3.fromRGB(0, 80, 180))
 })
 radiusGradient.Parent = radiusStroke
 
